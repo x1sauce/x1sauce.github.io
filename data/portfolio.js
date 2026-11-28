@@ -1,0 +1,83 @@
+// Site content and metadata. Run `npm run seo` after changing siteUrl.
+export const portfolio = {
+  metadata: {
+    siteUrl: 'https://x1sauce.github.io/',
+    title: 'Shawn Huang — SWE/AI Engineer | Portfolio',
+    description: 'The portfolio of Shawn Huang, a software engineer and U.S. Navy veteran based in Los Angeles, building backend, cloud, data, and AI-enabled systems.',
+    imagePath: 'assets/icons/og-card.svg',
+  },
+  profile: {
+    name: 'Shawn Huang',
+    initials: 'SH',
+    title: 'Software Engineer',
+    location: 'Los Angeles, CA',
+    greeting: 'Hello, world!',
+    photo: 'assets/images/portrait.jpg',
+    bio: 'I’m Shawn, a software engineer and U.S. Navy veteran based in Los Angeles. I build backend, cloud, data, and AI-enabled systems, and I’m pursuing an M.S. in Computer Science at USC with a focus on AI.',
+    portraitAlt: 'Illustrated portrait of Shawn Huang holding his dog',
+    availability: 'OPEN TO WHAT’S NEXT',
+    email: 'shawnhuang.hsx@gmail.com',
+  },
+  heroSkills: ['Python', 'TypeScript', 'SQL', 'Azure', 'Kubernetes', 'LLMs & RAG'],
+  about: [
+    { before: 'I am ', highlight: 'a software engineer', after: ' and U.S. Navy veteran based in Los Angeles, building backend, cloud, data, and AI-enabled systems.', direction: 'left' },
+    { before: 'I have worked with ', highlight: 'the U.S. EEOC', after: ' on cloud, data, and AI projects, and as a software development intern on full-stack, SQL-backed apps.', direction: 'right' },
+    { before: 'Before tech, I spent ', highlight: 'about nine years in the U.S. Navy', after: ' in aviation and operational roles — work that shaped how I value reliability, ownership, and clear communication.', direction: 'left' },
+  ],
+  locations: [
+    { id: 'place-01', label: 'Norfolk, VA', coordinates: [36.8508, -76.2859] },
+    { id: 'place-02', label: 'Newport News, VA', coordinates: [37.0871, -76.473] },
+    { id: 'place-03', label: 'Point Mugu, CA', coordinates: [34.1192, -119.121] },
+    { id: 'place-04', label: 'Rocklin, CA', coordinates: [38.7907, -121.2358] },
+    { id: 'place-05', label: 'Washington, D.C.', coordinates: [38.9072, -77.0369] },
+    { id: 'place-06', label: 'Los Angeles, CA', coordinates: [34.0224, -118.2851] },
+  ],
+  experience: [
+    { id: 'role-01', title: 'Aviation Boatswain’s Mate (Equipment)', organization: 'U.S. Navy · USS George Washington (CVN-73)', startDate: 'Oct 2015', endDate: 'Aug 2017', description: 'Ran checks, preventive maintenance and troubleshooting on the carrier’s catapult and arresting-gear systems, where safety rules are strict. Kept the maintenance and inventory records.', location: 'Norfolk, VA', locationId: 'place-01', technologies: ['Equipment maintenance', 'Inspections'], coordinates: [36.8508, -76.2859] },
+    { id: 'role-02', title: 'Housing Representative / Watchbill Leader', organization: 'U.S. Navy', startDate: 'Aug 2017', endDate: 'Aug 2018', description: 'Helped run barracks housing: room inspections with leadership, logging problems and resident concerns for follow-up, and managing the watchbill and duty schedule.', location: 'Newport News, VA', locationId: 'place-02', technologies: ['Inspections', 'Scheduling'], coordinates: [37.0871, -76.473] },
+    { id: 'role-03', title: 'MWR Representative / Shift Leader', organization: 'U.S. Navy', startDate: 'Aug 2018', endDate: 'Sep 2020', description: 'Shift leader at a busy Morale, Welfare and Recreation facility. Handled cash and daily transaction records, and helped run Navy-Marine Corps Relief Society fundraisers.', location: 'Newport News, VA', locationId: 'place-02', technologies: ['Team leadership', 'Cash accountability'], coordinates: [37.0871, -76.473] },
+    { id: 'role-04', title: 'Division Assistant Manager (E-5)', organization: 'U.S. Navy · Naval Base Ventura County', startDate: 'Oct 2020', endDate: 'Jun 2024', description: 'Led up to 15 sailors across three work centers. Planned maintenance, ran inspections and kept readiness records; supported Blue Angels and Thunderbirds air shows and base security duty.', location: 'Point Mugu, CA', locationId: 'place-03', technologies: ['Team leadership', 'Readiness reporting'], coordinates: [34.1192, -119.121] },
+    { id: 'role-05', title: 'Software Development Intern', organization: 'AllegiantVets', startDate: 'Dec 2023', endDate: 'Jun 2024', description: 'Built and tested full-stack apps with Next.js, Express and SQL-backed REST APIs. Debugged auth and CRUD endpoints, used SQL to track down defects, and deployed with Docker and CI/CD on Google Cloud App Engine.', location: 'Rocklin, CA', locationId: 'place-04', technologies: ['TypeScript', 'Next.js', 'SQL'], coordinates: [38.7907, -121.2358] },
+    { id: 'role-usc', title: 'M.S. in Computer Science (AI)', organization: 'University of Southern California', startDate: '', endDate: 'Expected Dec 2026', description: 'Graduate study focused on AI. Course projects include a spatial query engine on San Francisco OpenStreetMap data (up to 63× faster nearest-neighbor queries), stock price forecasting, and Amazon review sentiment analysis.', location: 'Los Angeles, CA', locationId: 'place-06', technologies: ['Python', 'NLP', 'Database systems'], coordinates: [34.0224, -118.2851] },
+    { id: 'role-06', title: 'IT Pathways Student Trainee', organization: 'U.S. EEOC · Office of the CIO', startDate: 'Jul 2026', endDate: 'Present', description: 'Modernizing enterprise data apps on Azure: debugging AKS services and PostgreSQL connections, validating migrations, tracing 44 legacy R Shiny apps for a Python rewrite, and a RAG proof of concept in Azure AI Foundry.', location: 'Washington, D.C. (remote, LA)', locationId: 'place-05', technologies: ['Azure', 'PostgreSQL', 'R Shiny'], coordinates: [38.9072, -77.0369] },
+  ],
+  skills: [
+    { category: 'Frontend', symbol: '</>', color: 'cyan', items: ['JavaScript', 'TypeScript', 'Next.js', 'R Shiny'] },
+    { category: 'Languages', symbol: '{}', color: 'yellow', items: ['Python', 'JavaScript', 'TypeScript', 'SQL'] },
+    { category: 'Backend', symbol: '⌘', color: 'pink', items: ['REST APIs', 'Express', 'Authentication', 'CRUD workflows', 'API testing'] },
+    { category: 'Cloud & DevOps', symbol: '☁', color: 'green', items: ['Microsoft Azure', 'AKS', 'Docker', 'Google Cloud App Engine'] },
+    { category: 'Databases', symbol: '▣', color: 'purple', items: ['PostgreSQL', 'SQLite', 'MongoDB', 'Schema migrations'] },
+    { category: 'AI / ML', symbol: '✳', color: 'cyan', items: ['RAG', 'Azure AI Foundry', 'NLP', 'scikit-learn'] },
+    { category: 'Tools', symbol: '⚒', color: 'yellow', items: ['Git', 'GitHub Actions', 'Power BI', 'Tableau'] },
+    { category: 'Architecture', symbol: '▤', color: 'green', items: ['App modernization', 'Data modeling', 'Data validation'] },
+    { category: 'Methodologies', symbol: '↻', color: 'pink', items: ['Regression testing', 'CI/CD'] },
+  ],
+  projects: [
+    { id: 'project-01', name: 'Amazon Review Sentiment Analysis', tagline: 'Classical NLP baselines vs. PyTorch neural architectures & MLM pretraining on 2.6M product reviews.', description: 'End-to-end sentiment classification and language modeling benchmark on 2.6M Amazon product reviews. Compares a classical TF-IDF pipeline (Logistic Regression at 91.1% accuracy on 40K test reviews, Perceptron, Naive Bayes, and an add-k bigram LM) against PyTorch models built from scratch — mean-pooled FFNN (83.2%), unidirectional LSTM, a custom scaled-attention Transformer encoder, and 2-epoch MLM pretraining transfer — with CLI runners, pytest suites, error analysis, and benchmark charts.', technologies: ['Python', 'PyTorch', 'scikit-learn', 'pandas', 'NLTK', 'pytest'], repository: 'https://github.com/x1sauce/amazon-review-sentiment', liveUrl: 'https://github.com/x1sauce/amazon-review-sentiment/blob/main/sentiment.ipynb', icon: '⌘', status: 'IN THE WILD' },
+    { id: 'project-02', name: 'Spatial Query Engine & Map Explorer', tagline: '2D KD-Tree & Uniform Grid spatial indexing on 201K OpenStreetMap POIs with a live browser X-Ray.', description: 'Built a 2D spatial indexing engine in Python and JavaScript comparing Brute-Force linear scan, Uniform Grid indexing, and a balanced KD-Tree across 201,623 Southern California OpenStreetMap POIs. Achieved sub-millisecond kNN and range queries (0.048 ms 1-NN KD-Tree and 0.084 ms 10-NN Grid vs. ~945 ms brute-force scan), paired with an interactive Leaflet web app that visualizes KD-Tree split planes, pruned subtrees, and scanned grid cells in real time.', technologies: ['Python', 'JavaScript', 'Leaflet', 'NumPy', 'pandas', 'pytest'], repository: 'https://github.com/x1sauce/spatial-query-engine', liveUrl: 'https://x1sauce.github.io/spatial-query-engine/', icon: '◈', status: 'LIVE DEMO' },
+    { id: 'project-03', name: 'TicketNinja Event Discovery', tagline: 'Full-stack event search platform with Ticketmaster, Spotify, geohashing, and interactive seatmaps.', description: 'Full-stack event discovery application built with Angular 20, Node.js/Express, and MongoDB. Features 7-character geohashed proximity search, debounced keyboard-navigable Ticketmaster autocomplete, artist profiles and discographies for music events, venue parking/policy guides, and optimistic Favorites with Undo toasts.', technologies: ['TypeScript', 'Angular', 'Node.js', 'Express', 'MongoDB', 'REST APIs'], repository: 'https://github.com/x1sauce/ticketninja', liveUrl: 'https://ticketninja.onrender.com/', icon: '✳', status: 'LIVE APP' },
+  ],
+  education: [
+    { degree: 'M.S. in Computer Science', institution: 'University of Southern California', period: 'Expected Dec 2026', location: 'Los Angeles, CA', note: 'Focus: Artificial Intelligence' },
+    { degree: 'B.S. in Information Technology', institution: 'American Military University', period: '2024', location: 'Online', note: 'GPA 3.985' },
+  ],
+  languages: [
+    { name: 'English', level: 'Fluent / Professional', rating: 5 },
+    { name: 'Mandarin Chinese', level: 'Native', rating: 5 },
+  ],
+  socials: [
+    { label: 'GitHub', url: 'https://github.com/x1sauce', symbol: '⌘' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/shawn-huang-a83534b3/', symbol: 'in' },
+    { label: 'Email', url: 'mailto:shawnhuang.hsx@gmail.com', symbol: '@' },
+    { label: 'Other profile', url: 'https://example.com/social', symbol: '↗' },
+  ],
+  terminalCommands: {
+    help: 'Show every available command', about: 'Get to know Shawn Huang', whoami: 'Print a quick identity card', experience: 'Browse the career timeline', skills: 'List the skill categories', projects: 'Open the projects viewer', education: 'View education and languages', contact: 'Get in touch', social: 'List social profiles', clear: 'Clear the current pane', history: 'Show commands from this session', theme: 'List or change the color theme', language: 'List or change the language', resume: 'Return to the visual portfolio', snake: 'Play Snake', 'skills-visual': 'Open the skill chart', calc: 'Calculate a numeric expression', matrix: 'Toggle the terminal rain', game: 'Alias for Snake',
+  },
+  terminalLocales: {
+    en: { name: 'English', greeting: 'Type help to see what you can do.', prompt: 'resume', unknown: 'Command not found', helpHeading: 'AVAILABLE COMMANDS' },
+    de: { name: 'Deutsch', greeting: 'Gib help ein, um Befehle zu sehen.', prompt: 'lebenslauf', unknown: 'Befehl nicht gefunden', helpHeading: 'VERFÜGBARE BEFEHLE' },
+    fr: { name: 'Français', greeting: 'Tapez help pour voir les commandes.', prompt: 'cv', unknown: 'Commande inconnue', helpHeading: 'COMMANDES DISPONIBLES' },
+    sq: { name: 'Shqip', greeting: 'Shkruani help për komandat.', prompt: 'jeteshkrim', unknown: 'Komanda nuk u gjet', helpHeading: 'KOMANDAT' },
+  },
+};

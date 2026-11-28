@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f3e9;
+  --surface: #fffdf5;
+  --ink: #19212b;
+  --muted: #515a64;
+  --line: #19212b;
+  --yellow: #ffe172;
+  --cyan: #8de0dc;
+  --pink: #ff9ca9;
+  --green: #b4dfac;
+  --purple: #d7bdea;
+  --border-width: 3px;
+  --shadow-offset: 6px;
+  --hard-shadow: 6px 6px 0 var(--ink);
+  --font-display: 'Space Grotesk', 'Arial Black', sans-serif;
+  --font-body: 'Space Grotesk', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', Consolas, monospace;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+  --page-width: 1280px;
+  --space-section: clamp(5rem, 10vw, 9rem);
+}
+
+:root[data-theme='night'] {
+  color-scheme: dark;
+  --paper: #182128;
+  --surface: #273239;
+  --ink: #f3f1e8;
+  --muted: #c9d0d0;
+  --line: #a8dcd3;
+  --yellow: #e8ce69;
+  --cyan: #71cfc9;
+  --pink: #e992a4;
+  --green: #9bc99d;
+  --purple: #c2a8d8;
+  --hard-shadow: 6px 6px 0 #10171c;
+}
