@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#161c25" />
+    <title>Terminal Resume — Shawn Huang</title>
+    <meta
+      name="description"
+      content="Interactive resume of Shawn Huang, Software Engineer."
+    />
+    <link rel="canonical" href="https://x1sauce.github.io/terminal.html" />
+    <meta property="og:title" content="Terminal Resume — Shawn Huang" />
+    <meta
+      property="og:description"
+      content="Interactive resume of Shawn Huang, Software Engineer."
+    />
+    <meta property="og:url" content="https://x1sauce.github.io/terminal.html" />
+    <meta
+      property="og:image"
+      content="https://x1sauce.github.io/assets/icons/og-card.svg"
+    />
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./css/terminal.css" />
+    <script type="module" src="./js/terminal.js"></script>
+  </head>
+  <body data-terminal-theme="default">
+    <div class="terminal-page">
+      <header class="page-header">
+        <a class="back-link" href="./index.html"
+          >← <span id="back-label">Visual portfolio</span></a
+        >
+        <span class="header-mark" aria-hidden="true">/ interactive resume</span>
+      </header>
+
+      <main class="terminal-window" aria-label="Interactive terminal resume">
+        <div class="window-bar">
+          <div class="window-identity">
+            <span class="window-dots" aria-hidden="true"
+              ><i></i><i></i><i></i></span
+            ><span id="window-title">Terminal Resume</span>
+          </div>
+          <div class="window-tools">
+            <label class="tool-label" for="theme-select">Theme</label>
+            <select id="theme-select" aria-label="Terminal theme">
+              <option value="default">Default</option>
+              <option value="dracula">Dracula</option>
+              <option value="solarized">Solarized</option>
+              <option value="nord">Nord</option>
+            </select>
+            <label class="tool-label" for="language-select">Language</label>
+            <select id="language-select" aria-label="Terminal language">
+              <option value="en">English</option>
+              <option value="de">Deutsch</option>
+              <option value="fr">Français</option>
+              <option value="sq">Shqip</option>
+            </select>
+          </div>
+        </div>
+        <div class="terminal-toolbar" aria-label="Terminal actions">
+          <button type="button" id="split-horizontal">
+            Split Horizontally
+          </button>
+          <button type="button" id="split-vertical">Split Vertically</button>
+          <button type="button" id="close-split" disabled>Close Split</button>
+          <button type="button" id="open-projects">Projects</button>
+          <span class="toolbar-hint"
+            >Try <kbd>help</kbd> · <kbd>Tab</kbd> completes</span
+          >
+        </div>
+        <div id="panes" class="panes" aria-label="Terminal panes"></div>
+        <div class="window-status" aria-live="polite">
+          <span id="active-pane-status">Pane 1 active</span
+          ><span>Ctrl+L clear · Ctrl+Shift+H/V split</span>
+        </div>
+      </main>
+      <p class="page-footnote">
+        Keyboard friendly · Everything here is yours to explore.
+      </p>
+    </div>
+
+    <dialog
+      id="projects-dialog"
+      class="terminal-dialog"
+      aria-labelledby="projects-title"
+    >
+      <div class="dialog-head">
+        <h2 id="projects-title">Projects</h2>
+        <button type="button" class="dialog-close" aria-label="Close projects">
+          ×
+        </button>
+      </div>
+      <div id="projects-content" class="dialog-body"></div>
+    </dialog>
+    <dialog
+      id="skills-dialog"
+      class="terminal-dialog"
+      aria-labelledby="skills-title"
+    >
+      <div class="dialog-head">
+        <h2 id="skills-title">Skills by category</h2>
+        <button
+          type="button"
+          class="dialog-close"
+          aria-label="Close skills chart"
+        >
+          ×
+        </button>
+      </div>
+      <div id="skills-content" class="dialog-body"></div>
+    </dialog>
+    <dialog
+      id="game-dialog"
+      class="terminal-dialog game-dialog"
+      aria-labelledby="game-title"
+    >
+      <div class="dialog-head">
+        <h2 id="game-title">Snake</h2>
+        <button type="button" class="dialog-close" aria-label="Close Snake">
+          ×
+        </button>
+      </div>
+      <div class="dialog-body">
+        <p class="game-instructions">
+          Use arrow keys or WASD to steer. Space pauses. Escape closes.
+        </p>
+        <div class="game-meta">
+          <strong>Score: <span id="game-score">0</span></strong
+          ><span id="game-status" role="status" aria-live="polite"
+            >Press Start to play.</span
+          >
+        </div>
+        <canvas
+          id="game-canvas"
+          width="360"
+          height="360"
+          tabindex="0"
+          role="img"
+          aria-label="Snake game board, 18 by 18 cells"
+        ></canvas>
+        <div class="game-directions" aria-label="Snake direction controls">
+          <button type="button" data-direction="ArrowUp" aria-label="Steer up">
+            ↑
+          </button>
+          <button
+            type="button"
+            data-direction="ArrowLeft"
+            aria-label="Steer left"
+          >
+            ←
+          </button>
+          <button
+            type="button"
+            data-direction="ArrowDown"
+            aria-label="Steer down"
+          >
+            ↓
+          </button>
+          <button
+            type="button"
+            data-direction="ArrowRight"
+            aria-label="Steer right"
+          >
+            →
+          </button>
+        </div>
+        <div class="game-actions">
+          <button type="button" id="game-start">Start / Reset</button
+          ><button type="button" id="game-pause" disabled>Pause</button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
