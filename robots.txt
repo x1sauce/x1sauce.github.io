@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://x1sauce.github.io/sitemap.xml
